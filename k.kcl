@@ -1,0 +1,10 @@
+package {
+    name = "agent_openai"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "agent_openai.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
